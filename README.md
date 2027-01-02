@@ -1,6 +1,6 @@
 # LP Launcher — downloads
 
-One place to open, install and update the Lost Pixel apps: LP PTZ, LP Cutout, Resolume Add-ons and LP Comp Fixer.
+One place to open, install and update the Lost Pixel apps: LP PTZ, LP Cutout, LP CueCard, LP Pixel Stage, Resolume Add-ons and LP Comp Fixer.
 
 **Download:** [LP Launcher Setup.exe](https://github.com/ZombieHunter512/lp-launcher-releases/raw/main/downloads/LP%20Launcher%20Setup.exe)
 
